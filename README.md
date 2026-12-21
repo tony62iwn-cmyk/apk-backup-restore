@@ -1,4 +1,4 @@
-# Apk Backup Restore
+# APK Backup Restore
 
 Backup your installed APKs and restore later. No root needed for user apps.
 
@@ -16,3 +16,7 @@ App data is not backed up by this. Only app list and paths. For data, use app's 
 - `adb devices` empty: driver problem or USB debugging OFF.
 - `unauthorized`: accept prompt on phone screen.
 - Script closes fast: copy Platform-Tools files in same folder.
+
+## Download
+
+Download the zip from Releases, unzip it, then follow steps above.
