@@ -10,3 +10,9 @@ Save list of your apps before wipe/flash. Restore from Play Store or your APK fi
 Copy Platform-Tools here, USB debugging ON, run script.
 
 App data is not backed up by this. Only app list and paths. For data, use app's own backup.
+
+## If it does not work
+
+- `adb devices` empty: driver problem or USB debugging OFF.
+- `unauthorized`: accept prompt on phone screen.
+- Script closes fast: copy Platform-Tools files in same folder.
